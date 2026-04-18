@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.heading{
+    border-radius: 20px;
+    background-color:  aqua;
+    padding: 20px;
+    margin: 5px;
+    text-align: center;
+}
+
+.main{
+    background: linear-gradient(135deg, aqua, #764ba2);
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    padding: 40px;
+    margin: 10px;
+}
+
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+/* Button */
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 10px;
+    background: #667eea;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+/* Results */
+#results {
+    margin-top: 15px;
+}
+
+#results h2 {
+    color: #333;
+}
+
+#results p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+#results h3 {
+    margin-top: 10px;
+    color: #444;
+}
+
+ul {
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* Error */
+#error {
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Utility */
+.hidden {
+    display: none;
+}
+
+/* Audio button */
+#play-audio {
+    margin: 10px 0;
+    width: 100%;
+}
+
+.hidden {
+            display: none;
+        }
+
+        .myclass {
+            padding: 12px 16px;
+            border: none;
+            border-radius: 10px;
+            background: blueviolet;
+            color: aqua;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }   
+
+div {
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(4, 47, 241, 0.3);
+
+}

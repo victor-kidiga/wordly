@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly</title>
+    <script src="index.js" defer></script>
+    <link rel="stylesheet" href = "index.css">
+    
+</head>
+<body>
+    <div class="heading">
+    <h1>WORLDLY DICTIONARY</h1>
+    </div>
+   <main class="main">
+    <form id="search-form">
+        <input type="text" id="search" placeholder="Search for a word..." required>
+        <button type="submit">Search</button>
+        <button class = "myclass">Favorites</button>
+        <button id="save-btn">⭐ Save to Favorites</button>
+    </form>
+
+    <div id="results"></div>
+
+    <p id="error" class="hidden"></p>
+
+    <audio id="audio"></audio>
+   
+    <ul id="fav-list"><aside id="favorites-section">
+        <h2>Saved Words</h2>
+        <ul id="favorites-list"></ul>
+    </aside></ul>
+    </main>
+</body>
+</html>
